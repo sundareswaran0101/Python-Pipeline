@@ -1,6 +1,6 @@
 pipeline{
     agent {
-     label 'linux-node'
+     label 'VM1'
     }
     environment{
         VENV_PATH = '.venv'
